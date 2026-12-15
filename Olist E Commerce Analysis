@@ -1,0 +1,19 @@
+brief summary
+
+Olist E Commerce Analysis
+This project analyzes Olist's relational e commerce data in Power BI to evaluate revenue drivers, payment methods, and delivery logistics.
+
+Key Findings
+Late deliveries significantly lower customer satisfaction, with delayed orders averaging much lower review scores.
+
+Freight costs represent a significant portion of order value for certain regions.
+
+The repeat purchase rate is low, highlighting challenges with customer retention.
+
+Data Cleaning Steps
+Aggregated geolocation data by zip code to prevent duplicate joins.
+
+Handled null categories by classifying them as Uncategorized.
+
+Dataset
+Source: Brazilian E Commerce Public Dataset by Olist on Kaggle.
