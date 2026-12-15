@@ -1,0 +1,10 @@
+# Ignore raw dataset files and archives
+data/*.csv
+*.zip
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
