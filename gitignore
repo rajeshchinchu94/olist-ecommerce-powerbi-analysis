@@ -2,9 +2,12 @@
 data/*.csv
 *.zip
 
-# OS and IDE files
+# Python & Jupyter artifacts
+.ipynb_checkpoints/
+__pycache__/
+venv/
+.env
+
+# OS files
 .DS_Store
 Thumbs.db
-.vscode/
-.idea/
-
